@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MIS301 Chapter 6 Review</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --line: #d1d5db;
+      --accent: #1d4ed8;
+      --accent-light: #dbeafe;
+      --shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    h1 {
+      text-align: center;
+      margin: 0;
+      font-size: 2.4rem;
+      letter-spacing: 0.3px;
+    }
+
+    h2 {
+      margin: 0 0 18px;
+      font-size: 1.5rem;
+    }
+
+    hr {
+      border: none;
+      height: 3px;
+      background: linear-gradient(to right, transparent, var(--line), transparent);
+      margin: 30px 0;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      margin-top: -4px;
+      margin-bottom: 22px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 20px 22px;
+      margin-bottom: 20px;
+      border: 1px solid rgba(209, 213, 219, 0.65);
+    }
+
+    .term-title {
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #111827;
+    }
+
+    .question-number {
+      font-weight: 700;
+      font-size: 1.05rem;
+      margin-bottom: 10px;
+    }
+
+    .question-prompt {
+      margin-top: 14px;
+      font-weight: 700;
+    }
+
+    ol.options {
+      margin-top: 14px;
+      margin-bottom: 0;
+      padding-left: 24px;
+    }
+
+    ol.options li {
+      margin-bottom: 8px;
+      padding-left: 4px;
+    }
+
+    details {
+      margin-top: 16px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+      background: #fafafa;
+    }
+
+    summary {
+      cursor: pointer;
+      list-style: none;
+      position: relative;
+      padding: 12px 16px 12px 40px;
+      font-weight: 700;
+      user-select: none;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::before {
+      content: ">";
+      position: absolute;
+      left: 16px;
+      top: 10px;
+      font-size: 1.15rem;
+      color: var(--accent);
+      transition: transform 0.2s ease;
+    }
+
+    details[open] summary::before {
+      transform: rotate(90deg);
+    }
+
+    .answer-box {
+      padding: 14px 16px 16px;
+      background: #fff;
+      border-top: 1px solid var(--line);
+    }
+
+    .answer-box p {
+      margin: 0 0 10px;
+    }
+
+    .works-cited a {
+      display: block;
+      color: var(--accent);
+      text-decoration: none;
+      margin-bottom: 12px;
+      word-break: break-word;
+    }
+
+    .works-cited a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-note {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 28px 14px 48px;
+      }
+
+      h1 {
+        font-size: 1.9rem;
+      }
+
+      .card {
+        padding: 16px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>MIS301 Chapter 6 Review</h1>
+
+    <hr>
+
+    <section>
+      <h2>Vocabulary Terms</h2>
+      <p class="section-intro">
+        Review these key Chapter 6 terms before testing yourself with the practice questions below.
+      </p>
+
+      <div class="card">
+        <div class="term-title">1. Fab</div>
+        <p>
+          A fab, short for fabrication facility, is a specialized factory that produces semiconductor chips.
+          Fabs can cost upwards of $20 billion and use millions of gallons of water per day, requiring intensive
+          treatment after use. The process includes designing the chip layout, creating the mask that defines
+          the circuit pattern, and using lithography to transfer the pattern onto a silicon wafer. Layers are
+          then deposited and etched onto the wafer, which is tested, diced, and packaged into functional
+          semiconductor chips.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="term-title">2. Emulator</div>
+        <p>
+          An emulator is hardware or software that allows one system to behave like another. Emulators let a
+          host machine run applications designed for a different operating system or processor environment. In
+          Apple’s CPU optimization strategy, an emulator allowed existing applications to communicate with the
+          new CPU architecture so older software could still run.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="term-title">3. Grid vs. Cluster Computing</div>
+        <p>
+          Grid computing is a network of similar or different computers across various locations that work
+          together to perform complex tasks, often using different hardware and operating systems. Cluster
+          computing connects similar computers so they function as one coordinated system. Cluster computing is
+          generally easier to manage and maintain because the machines are more alike.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="term-title">4. Multicore Processor</div>
+        <p>
+          A multicore processor is a processor that contains multiple processing units, called cores, on a single
+          chip. Each core can work independently and at the same time, which increases processing power and
+          capability. Multicore processors typically run cooler and use less power than a single very fast chip,
+          and they can still run older software by using one core at a time.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="term-title">5. Supercomputer</div>
+        <p>
+          A supercomputer is an extremely powerful computer that is among the fastest in the world at the time of
+          its introduction. It can process massive amounts of data and solve highly complex problems at very high
+          speeds. Supercomputers rely on specialized hardware and software and are built to handle parallel
+          processing with many microprocessors working together.
+        </p>
+      </div>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>Practice Questions</h2>
+      <p class="section-intro">
+        Answer each question first, then click the dropdown to reveal the correct answer and explanation.
+      </p>
+
+      <div class="card">
+        <div class="question-number">1.</div>
+        <p>
+          A graphic design club uses new Apple laptops with updated chips, but some older design software still
+          works even before developers rewrite the programs for the new chip architecture. Club members are
+          surprised that the software keeps running during the transition to the new hardware.
+        </p>
+        <p class="question-prompt">
+          Which concept best explains why the older software can still run on the new machines?
+        </p>
+        <ol class="options" type="A">
+          <li>An emulator that helps old applications communicate with the new CPU</li>
+          <li>A multicore processor that splits the old software across several cores</li>
+          <li>A cluster computing system that links all student laptops together</li>
+          <li>A fab that redesigns the old software into a new chip layout</li>
+        </ol>
+
+        <details>
+          <summary>Show answer and explanation</summary>
+          <div class="answer-box">
+            <p><strong>Correct answer:</strong> A</p>
+            <p>
+              An emulator is used so software built for an older system or processor can still run on a newer
+              one. That matches the scenario exactly and reflects Apple’s transition strategy. B is wrong because
+              multiple cores improve processing, but they do not translate old software for a new architecture.
+              C confuses software compatibility with distributed computing. D confuses chip manufacturing with
+              software execution.
+            </p>
+          </div>
+        </details>
+      </div>
+
+      <div class="card">
+        <div class="question-number">2.</div>
+        <p>
+          A national weather research center wants to predict hurricane paths more accurately. It uses a machine
+          built with many processors working at the same time to handle huge amounts of data and solve very
+          difficult calculations quickly. The system is one of the fastest in the world for its period.
+        </p>
+        <p class="question-prompt">
+          Which term best describes this type of machine?
+        </p>
+        <ol class="options" type="A">
+          <li>A fab</li>
+          <li>An emulator</li>
+          <li>A supercomputer</li>
+          <li>A multicore processor</li>
+        </ol>
+
+        <details>
+          <summary>Show answer and explanation</summary>
+          <div class="answer-box">
+            <p><strong>Correct answer:</strong> C</p>
+            <p>
+              A supercomputer is designed to process huge amounts of data and solve hard problems at extremely
+              high speed using heavy parallel processing. That is exactly what the weather center is doing. A fab
+              manufactures chips, not weather models. An emulator allows one system to mimic another. A multicore
+              processor is one chip with multiple cores, but the scenario describes a much larger and more
+              powerful computing system.
+            </p>
+          </div>
+        </details>
+      </div>
+
+      <div class="card">
+        <div class="question-number">3.</div>
+        <p>
+          A semiconductor company wants to enter the chip manufacturing business. Executives learn they would need
+          a massive facility with cleanrooms, lithography equipment, huge water use, and extensive power
+          infrastructure before making even a single advanced chip. They realize the facility itself is a major
+          barrier to entry.
+        </p>
+        <p class="question-prompt">
+          Which term best fits the facility being described?
+        </p>
+        <ol class="options" type="A">
+          <li>A cluster</li>
+          <li>A fab</li>
+          <li>An emulator</li>
+          <li>A supercomputer</li>
+        </ol>
+
+        <details>
+          <summary>Show answer and explanation</summary>
+          <div class="answer-box">
+            <p><strong>Correct answer:</strong> B</p>
+            <p>
+              A fab is the specialized semiconductor manufacturing facility described in the scenario. It includes
+              expensive equipment, strict environmental controls, and extensive water and power needs. A cluster
+              is a coordinated group of computers, not a chip factory. An emulator is software or hardware that
+              imitates another system. A supercomputer is a high-performance computer, not the place where chips
+              are manufactured.
+            </p>
+          </div>
+        </details>
+      </div>
+
+      <div class="card">
+        <div class="question-number">4.</div>
+        <p>
+          A student video editing app needs to render clips faster without making laptops overheat. The developers
+          choose chips that can perform several tasks at the same time while using less power than one extremely
+          fast single-core chip. They also want the app to remain compatible with some older software tools.
+        </p>
+        <p class="question-prompt">
+          Which hardware choice best matches this goal?
+        </p>
+        <ol class="options" type="A">
+          <li>A fab with more lithography stations</li>
+          <li>A supercomputer with remote access</li>
+          <li>A multicore processor with several cores on one chip</li>
+          <li>An emulator that replaces the processor entirely</li>
+        </ol>
+
+        <details>
+          <summary>Show answer and explanation</summary>
+          <div class="answer-box">
+            <p><strong>Correct answer:</strong> C</p>
+            <p>
+              A multicore processor is designed to handle multiple tasks at the same time while using power more
+              efficiently than a single very fast chip. That matches the scenario's goals of speed, lower heat,
+              and compatibility with older software. A fab is a manufacturing facility, not the chip choice
+              itself. A supercomputer is far beyond what a laptop app would use. An emulator helps with
+              compatibility, but it does not replace the underlying processor.
+            </p>
+          </div>
+        </details>
+      </div>
+
+      <div class="card">
+        <div class="question-number">5.</div>
+        <p>
+          A university research team connects many computers from different campuses to work on a large
+          scientific project. Some machines use different operating systems and hardware, but they still share
+          computing tasks across locations. Another team instead links a set of very similar machines in one lab
+          because that setup is easier to manage.
+        </p>
+        <p class="question-prompt">
+          Which statement best explains the difference between the two approaches?
+        </p>
+        <ol class="options" type="A">
+          <li>Grid computing uses similar machines in one place, while cluster computing uses mixed machines across many places</li>
+          <li>Grid computing links different computers across locations, while cluster computing links similar computers as one system</li>
+          <li>Grid computing is mainly for running old software, while cluster computing is mainly for manufacturing chips</li>
+          <li>Grid computing depends on one processor core, while cluster computing depends on a single high-speed processor</li>
+        </ol>
+
+        <details>
+          <summary>Show answer and explanation</summary>
+          <div class="answer-box">
+            <p><strong>Correct answer:</strong> B</p>
+            <p>
+              Grid computing connects computers that may differ in hardware, operating system, and location,
+              while cluster computing usually connects similar machines to act like one system. That is exactly
+              the distinction shown in the scenario. A reverses the concepts. C confuses computing models with
+              emulators and fabs. D incorrectly describes both systems as relying on a single processor rather
+              than coordinated multiple machines.
+            </p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <hr>
+
+    <section class="works-cited">
+      <h2>Works Cited</h2>
+      <a href="https://www.lenovo.com/us/en/glossary/what-is-a-fab/?orgRef=https%253A%252F%252Fwww.google.com%252F" target="_blank" rel="noopener noreferrer">
+        Lenovo: What is a Fab?
+      </a>
+      <a href="https://www.spiceworks.com/soft-tech/what-are-emulators/" target="_blank" rel="noopener noreferrer">
+        Spiceworks: What Are Emulators?
+      </a>
+      <a href="https://www.geeksforgeeks.org/computer-networks/difference-between-grid-computing-and-cluster-computing/" target="_blank" rel="noopener noreferrer">
+        GeeksforGeeks: Difference Between Grid Computing and Cluster Computing
+      </a>
+      <a href="https://www.lenovo.com/us/en/glossary/multicore-processor/?orgRef=https%253A%252F%252Fwww.google.com%252F" target="_blank" rel="noopener noreferrer">
+        Lenovo: Multicore Processor
+      </a>
+      <a href="https://www.lenovo.com/us/en/glossary/supercomputer/?orgRef=https%253A%252F%252Fwww.google.com%252F" target="_blank" rel="noopener noreferrer">
+        Lenovo: Supercomputer
+      </a>
+      <p class="footer-note">
+        Built for Chapter 6 review. Paste this into your <code>index.html</code> file for GitHub Pages.
+      </p>
+    </section>
+  </div>
+</body>
+</html>
